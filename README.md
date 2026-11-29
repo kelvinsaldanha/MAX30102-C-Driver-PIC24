@@ -8,7 +8,7 @@
 ![Status](https://img.shields.io/badge/status-stable-brightgreen?style=for-the-badge)
 ![Institution](https://img.shields.io/badge/CEFET--MG%20%7C%20UFCI-Final%20Project-orange?style=for-the-badge)
 
-**A portable, hardware-independent C driver for the MAX30102 pulse oximetry and heart rate sensor, developed as a final project for the third year of the Integrated Technical High School in Electronics at CEFET-MG (now UFCI).**
+**A portable, hardware-independent C driver for the MAX30102 pulse oximetry and heart rate sensor, developed as a final project for the third year of the Integrated Technical High School in Biomedical Equipment at CEFET-MG (now UFCI).**
 
 [Overview](#-overview) · [Features](#-features) · [Quick Start](#-quick-start) · [Full API](#-full-api) · [Function Catalog](#-function-catalog) · [References](#-references)
 
@@ -790,7 +790,7 @@ SOFTWARE.
 
 <div align="center">
 
-**Made with 💙 by CEFET-MG (UFCI) students**  
-*"From the classroom to the repository — biomedical instrumentation in practice."*
+**Developed by CEFET-MG students 💙**
+*Where biomedical engineering meets embedded technology.*
 
 </div>
